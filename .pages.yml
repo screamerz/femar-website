@@ -1,0 +1,7 @@
+# Pages CMS (app.pagescms.org): phone-friendly uploads to the website gallery.
+media:
+  - name: gallery
+    label: Gallery photos
+    input: gallery
+    output: /gallery
+    categories: [image]
